@@ -1,9 +1,9 @@
 cask "sapira-media-player" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.4"
-  sha256 arm:   "0f2b1d822a08097580ce8201045b6a51bb1d1e1ed81676b855fb46934ae61e4b",
-         intel: "755ae49731ac31f5c8aa8d925d9e216fa811aa856999fce749def46d66cc70c4"
+  version "0.2.5"
+  sha256 arm:   "187f19d17b3d85255ff92230322d47f2b99a872de14e0928df0be369ce55d430",
+         intel: "1de0656f0ed0ec8c97aeb3b8c21ea5e3dac4f7f647ad556027c47e5b800c7c7b"
 
   url "https://download.sapiraplayer.com/dl/v#{version}/Sapira-Media-Player-#{version}-#{arch}.dmg"
   name "Sapira Media Player"
